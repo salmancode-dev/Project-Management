@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+#taskList::-webkit-scrollbar{
+    display: none;
+}
+
+
+/* .no-scrollbar::-webkit-scrollbar{
+    display: none;
+}
+.no-scrollbar{
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+} */
